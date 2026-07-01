@@ -1,0 +1,82 @@
+.navbar {
+    background-color: rgb(14, 6, 6);
+    color: white;
+
+}
+
+h1,
+ul,
+li {
+    display: inline-block;
+}
+
+h1 {
+    display: inline-block;
+}
+
+
+
+ul {
+    margin-left: 70%;
+    color:hsl(50%,75%,50%)
+    
+}
+li:hover{
+    color:grey;
+    cursor:pointer;
+}
+
+input {
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    width:400px
+
+
+}
+
+.searchbar {
+    
+    text-align: center;
+}
+.products{
+    text-align:center;
+}
+
+.box1{
+    display:inline-block;
+    border-color:black;
+    border-style:solid;
+    width:280px;
+    padding:20px;
+    margin-left:20px;
+    text-align:center;
+}
+.box2{
+    display:inline-block;
+    border-color:rgb(0, 0, 0);
+    border-style:solid;
+    width:280px;
+    padding:20px;
+    margin-left:20px;
+    text-align:center;
+}
+.box3{
+ display:inline-block;
+ border-color:black;
+ border-style:solid;
+ width:280px;
+ padding:20px;
+ margin-left:20px;
+ text-align:center;
+}
+
+.aboutus{
+    text-align:center;
+    background-color:rgb(74, 73, 73);
+    color:rgb(255, 255, 255);
+    padding:20px;
+    margin-top:20px;
+}
+
+
